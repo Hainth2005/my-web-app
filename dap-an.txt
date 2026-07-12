@@ -68,3 +68,9 @@ git add contact.html
 git commit -m "Feat: Add contact page"
 git add dap-an.txt
 git commit -m "Doc: Add new sentence"
+
+git checkout develop
+git merge feature/contact
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
+git push -u origin develop
