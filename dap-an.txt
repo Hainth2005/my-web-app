@@ -2,7 +2,11 @@ git init
 git add index.html
 git commit -m "Initial: Initialize project with index.html"
 git status
+git log
 git add dap-an.txt
 git commit -m "Feat: Add new sentence"
 git add index.html
 git commit -m "Feat: Add welcome message to index.html"
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
+git log --oneline
