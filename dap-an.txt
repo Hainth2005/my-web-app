@@ -42,3 +42,8 @@ git add .
 git commit -m "Fix: Fix bug footer v1, v2"
 git add dap-an.txt
 git commit -m "Doc: Add new sentence"
+
+Phần 3
+git remote add origin https://github.com/Hainth2005/my-web-app
+git remote -v
+git push -u origin master
