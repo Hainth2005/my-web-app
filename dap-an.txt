@@ -1,0 +1,4 @@
+git init
+git add index.html
+git commit -m "Initial: Initialize project with index.html"
+git status
