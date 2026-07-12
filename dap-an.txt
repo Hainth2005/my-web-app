@@ -17,3 +17,10 @@ git checkout -b feature/navigation
 notepad nav.js
 git add nav.js
 git commit -m "Feat: Add navigation bar functionality"
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
+git checkout master
+git merge feature/navigation
+git branch -d feature/navigation
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
