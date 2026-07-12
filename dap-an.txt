@@ -24,6 +24,13 @@ git merge feature/navigation
 git branch -d feature/navigation
 git add dap-an.txt
 git commit -m "Doc: Add new sentence"
+*Feater footer
+git checkout -b feature/footer
+git add index.html
+git commit -m "Feat: Add footer v1"
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
+*Master footer
 git checkout master
 git add index.html
 git commit -m "Feat: Add footer v2"
