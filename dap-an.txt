@@ -1,3 +1,4 @@
+Phần 1
 git init
 git add index.html
 git commit -m "Initial: Initialize project with index.html"
@@ -10,3 +11,9 @@ git commit -m "Feat: Add welcome message to index.html"
 git add dap-an.txt
 git commit -m "Doc: Add new sentence"
 git log --oneline
+
+Phần 2
+git checkout -b feature/navigation
+notepad nav.js
+git add nav.js
+git commit -m "Feat: Add navigation bar functionality"
