@@ -47,3 +47,11 @@ Phần 3
 git remote add origin https://github.com/Hainth2005/my-web-app
 git remote -v
 git push -u origin master
+git add index.html
+git commit -m "Feat: Change welcome message"
+git push -u origin bugfix/typo
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
+git checkout master
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
