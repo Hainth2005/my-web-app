@@ -62,3 +62,11 @@ git revert a54daca
 git log --oneline
 git add dap-an.txt
 git commit -m "Doc: Add new sentence"
+
+Phần 5: 
+git checkout master
+git checkout -b hotfix/bug
+git add nav.js
+git commit -m "Fix: Fix naigation bug"
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
