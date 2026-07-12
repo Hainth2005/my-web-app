@@ -52,6 +52,13 @@ git commit -m "Feat: Change welcome message"
 git push -u origin bugfix/typo
 git add dap-an.txt
 git commit -m "Doc: Add new sentence"
+
+Phần 4
 git checkout master
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
+git log --oneline
+git revert a54daca
+git log --oneline
 git add dap-an.txt
 git commit -m "Doc: Add new sentence"
