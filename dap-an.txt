@@ -62,3 +62,9 @@ git revert a54daca
 git log --oneline
 git add dap-an.txt
 git commit -m "Doc: Add new sentence"
+git checkout -b develop
+git checkout -b feature/contact
+git add contact.html
+git commit -m "Feat: Add contact page"
+git add dap-an.txt
+git commit -m "Doc: Add new sentence"
